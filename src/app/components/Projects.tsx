@@ -8,14 +8,14 @@ import ProjectCard, { type ProjectCardProps } from './ProjectCard';
 const allProjects: ProjectCardProps[] = [
   // ── Benmore Production Projects ──────────────────────────────────────────
   {
-    title: 'BizSalt',
+    title: 'BizSult',
     description:
       'White-label business formation platform automating LLC, S-Corp, and corporation filings across all 50 U.S. states via CorpNet API. Features Stripe payment processing, Celery background jobs, automated document management, and 89% test coverage across 881 passing tests.',
     tags: ['Django', 'PostgreSQL', 'Stripe', 'Celery', 'Redis', 'REST API', 'Heroku', 'Pytest'],
     link: 'https://www.bizsult.com/',
   },
   {
-    title: 'Gladys: Skincare Recommendation Engine',
+    title: 'Gladys / Prism: Skincare Recommendation Engine',
     description:
       'Guardrail-driven skincare platform with a 7-step questionnaire engine generating personalized AM/PM routines using 10 deterministic guardrails and 6 recommendation pathways. Privacy-first design with Phase 2 roadmap for selfie-based skin analysis via open-source SDKs.',
     tags: ['Django', 'React', 'Vite', 'PostgreSQL', 'Framer Motion', 'Mailjet', 'Tailwind'],

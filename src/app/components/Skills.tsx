@@ -61,7 +61,7 @@ const categories: Category[] = [
 const stats = [
   { value: '75+', label: 'Technologies' },
   { value: '6',   label: 'Domains' },
-  { value: '3+',  label: 'Years Active' },
+  { value: '4+',  label: 'Years Active' },
 ];
 
 function SkillCard({ cat, index }: { cat: Category; index: number }) {
